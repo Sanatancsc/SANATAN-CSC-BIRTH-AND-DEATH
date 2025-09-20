@@ -1,0 +1,234 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Civil Registration System</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/mdbootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/mdbootstrap/css/mdb.min.css" rel="stylesheet">
+
+    <!-- MDBootstrap JS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mdbootstrap/js/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mdbootstrap/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mdbootstrap/js/mdb.min.js"></script><style type="text/css">/* Chart.js */
+@-webkit-keyframes chartjs-render-animation{from{opacity:0.99}to{opacity:1}}@keyframes chartjs-render-animation{from{opacity:0.99}to{opacity:1}}.chartjs-render-monitor{-webkit-animation:chartjs-render-animation 0.001s;animation:chartjs-render-animation 0.001s;}</style>
+    <!-- Custom styles -->
+    <style>
+        /* Custom styles for demo */
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #234a7d !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        .navbar-nav .nav-link {
+            color: #ffffff !important;
+            font-size: 14px;
+            font-weight: 550 !important;
+        }
+
+        .bgimage1 {
+            background-image: url('nb1.png');
+            background-size: contain;
+            /* This makes the background image cover the entire area */
+            background-repeat: space;
+            background-repeat: no-repeat;
+            /* This prevents the image from repeating */
+            background-position: center center;
+            /* This centers the image */
+        }
+
+        .bgimage2 {
+            background-image: url('img2.png');
+            background-size: cover;
+            /* This makes the background image cover the entire area */
+            background-repeat: no-repeat;
+            /* This prevents the image from repeating */
+            background-position: center center;
+            /* This centers the image */
+        }
+        img {
+            -webkit-user-drag: none; /* Safari and Chrome */
+            -khtml-user-drag: none; /* Konqueror */
+            -moz-user-drag: none; /* Firefox */
+            -o-user-drag: none; /* Opera */
+            user-drag: none; /* CSS3 */
+            pointer-events: none; /* Disables all mouse events */
+        }
+    </style>
+<style type="text/css">/* Chart.js */
+@-webkit-keyframes chartjs-render-animation{from{opacity:0.99}to{opacity:1}}@keyframes chartjs-render-animation{from{opacity:0.99}to{opacity:1}}.chartjs-render-monitor{-webkit-animation:chartjs-render-animation 0.001s;animation:chartjs-render-animation 0.001s;}</style></head>
+
+<body>
+    <div style="margin-right: 0px;margin-left: 0px;" class="d-flex align-items-start bg-body-tertiary row">
+        <div style="padding-right: 0px;padding-left: 0px;" class="col-12 ">
+            <img id="responsive-img" class="img-fluid" src="nb600.png" alt="" draggable="false">
+
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark" style="display: none;">
+        <div class="container">
+            <a class="navbar-brand" href="#"></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item mr-2">
+                        <a class="nav-link waves-effect waves-light" href="#">Home <span class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item mr-2">
+                        <a class="nav-link waves-effect waves-light" href="#">About CRS</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle waves-effect waves-light" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">RBD Act and Model Rules</a>
+                         
+                    </li>
+                    <li class="nav-item mr-2">
+                        <a class="nav-link waves-effect waves-light" href="#">Circulars</a>
+                    </li>
+                    <li class="nav-item mr-2">
+                        <a class="nav-link dropdown-toggle waves-effect waves-light" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Forms</a>
+                    
+                    </li>
+                    <li class="nav-item mr-2">
+                        <a class="nav-link dropdown-toggle waves-effect waves-light" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">FAQs</a>
+                    </li>
+                    <li class="nav-item mr-2">
+                        <a class="nav-link waves-effect waves-light" href="#">How To Apply</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row d-flex justify-content-center">
+            <div class="col-md-5">
+                <div class="card">
+                    <div style="padding: 25px;box-shadow: 4px -5px 13px -1px grey;border-radius: .25rem;" class="card-body">
+                        <table class="table table-bordered">
+                            <tbody>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">
+                                        Registration Number</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">B2025990347004869</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">NAME</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">YASH</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">GENDER</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">MALE</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">DOB</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">09-10-2010                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">Name Of
+                                        Mother</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">POONAM DEVI</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">Name Of
+                                        Father</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">DHARMBIR SINGH</td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">
+                                        Place of Birth</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">PRIMARY HEALTH CENTRE JUI KALAN, DIST-BHIWANI                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">
+                                        Registration Date</td>
+                                    <td style="padding-top: 0.5rem;padding-bottom: 0.5rem;" class="text-left">01-08-2025                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="pt-5 pb-4" style="background: radial-gradient(circle, #138f78 0, #234a7d 100%);">
+
+        <div class="row col-md-12 d-flex justify-content-center">
+            <div class="col-md-2 col-5 text-center pb-2">
+                <img src="d1.png" width="150" alt="" draggable="false">
+            </div> &nbsp;
+            <div class="col-md-2 col-5 text-center pb-2">
+                <img src="d2.png" width="150" alt="" draggable="false">
+            </div>&nbsp;
+            <div class="col-md-2 col-5 text-center pb-2">
+                <img src="d3.png" width="150" alt="" draggable="false">
+            </div>&nbsp;
+            <div class="col-md-2 col-5 text-center pb-2">
+                <img src="d4.png" width="150" alt="" draggable="false">
+            </div>&nbsp;
+            <div class="col-md-2 col-5 text-center pb-2">
+                <img src="d5.png" width="150" alt="" draggable="false">
+            </div>&nbsp;
+        </div>
+        <div class="row mt-5 col-md-12 d-flex justify-content-center text-center">
+           <p class="text-white text-center">Website Policy&nbsp;&nbsp;|&nbsp;&nbsp;Mobile App Privacy Policy&nbsp;&nbsp;|&nbsp;&nbsp;Terms &amp; Conditions&nbsp;&nbsp;|&nbsp;&nbsp;Accessibility Statement&nbsp;&nbsp;|&nbsp;&nbsp;Web Information Manager</p>
+        </div>
+        <div class="row mt-2 col-md-12 d-flex justify-content-center">
+            <p class="text-white text-center">Feedback&nbsp;&nbsp;|&nbsp;&nbsp;Sitemap&nbsp;&nbsp;|&nbsp;&nbsp;Contact Us&nbsp;&nbsp;|&nbsp;&nbsp;Vacancies&nbsp;&nbsp;|&nbsp;&nbsp;Product &amp; Services&nbsp;&nbsp;|&nbsp;&nbsp;Pricing&nbsp;&nbsp;|&nbsp;&nbsp;Cancellation Policy&nbsp;&nbsp;|&nbsp;&nbsp;Grievance Management Policy</p>
+         </div>
+
+    </section>
+
+    <script>
+        function updateImageSource() {
+            const img = document.getElementById('responsive-img');
+            const width = window.innerWidth;
+
+            if (width >= 1080) {
+                document.getElementsByClassName('navbar ')[0].style.display = '';
+                img.src = "nb1280.png";
+            } else if (width >= 990) {
+                document.getElementsByClassName('navbar ')[0].style.display = 'none';
+                img.src = "nb1080.png";
+            } else if (width >= 800) {
+                document.getElementsByClassName('navbar ')[0].style.display = 'none';
+                img.src = "nb990.png";
+            } else if (width >= 600) {
+                document.getElementsByClassName('navbar ')[0].style.display = 'none';
+                img.src = "nb800.png";
+            } else if (width >= 400) {
+                document.getElementsByClassName('navbar ')[0].style.display = 'none';
+                img.src = "nb600.png";
+            } else {
+                document.getElementsByClassName('navbar ')[0].style.display = 'none';
+                img.src = "nb400.png";
+            }
+        }
+
+        window.addEventListener('resize', updateImageSource);
+        window.addEventListener('load', updateImageSource);
+    </script>
+
+<script>
+    document.getElementById('responsive-img').oncontextmenu = function(event) {
+        event.preventDefault();
+    };
+</script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <!-- Material Design for Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.2/js/mdb.min.js"></script>
+
+
+
+<div class="hiddendiv common"></div></body></html>

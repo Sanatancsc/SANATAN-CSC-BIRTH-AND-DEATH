@@ -1,0 +1,84 @@
+/* Body & Background */
+body {
+    background: linear-gradient(to bottom right, #138f78, #234a7d);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+/* Container & Card */
+.container {
+    margin-top: 50px;
+    max-width: 600px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    padding: 30px;
+    transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    color: #234a7d;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* Form Inputs */
+form input[type="text"],
+form input[type="date"],
+form select {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px 15px;
+    width: 100%;
+    transition: all 0.2s ease-in-out;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #138f78;
+    box-shadow: 0 0 5px rgba(19,143,120,0.5);
+    outline: none;
+}
+
+/* Labels */
+form label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Submit Button */
+form button[type="submit"] {
+    background-color: #138f78;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+form button[type="submit"]:hover {
+    background-color: #0f6a5a;
+}
+
+/* Footer or Info Text */
+.info-text {
+    text-align: center;
+    margin-top: 15px;
+    color: #fff;
+    font-size: 14px;
+}

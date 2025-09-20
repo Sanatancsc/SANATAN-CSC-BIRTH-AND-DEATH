@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/mdbootstrap/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container mt-5">
+    <h2>Candidate Registration</h2>
+    <form action="/register" method="POST">
+      <div class="mb-3">
+        <label>Registration Number</label>
+        <input type="text" name="regNumber" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Name</label>
+        <input type="text" name="name" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Gender</label>
+        <select name="gender" class="form-control" required>
+          <option value="">Select</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label>DOB</label>
+        <input type="date" name="dob" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Mother's Name</label>
+        <input type="text" name="mother" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Father's Name</label>
+        <input type="text" name="father" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Place of Birth</label>
+        <input type="text" name="birthPlace" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Registration Date</label>
+        <input type="date" name="regDate" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
